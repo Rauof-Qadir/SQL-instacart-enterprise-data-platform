@@ -1,0 +1,71 @@
+{
+    "project": "Instacart Enterprise Grocery Intelligence Platform",
+    "generated_at_utc": "2026-12-22T11:56:11.547207+00:00",
+    "overall_status": "PASS",
+    "dataset_summary": {
+        "files_profiled": 6,
+        "total_rows_across_files": 37290032,
+        "files": [
+            {
+                "file_name": "aisles.csv",
+                "total_rows": 134,
+                "total_columns": 2,
+                "file_size_mb": 0.0
+            },
+            {
+                "file_name": "departments.csv",
+                "total_rows": 21,
+                "total_columns": 2,
+                "file_size_mb": 0.0
+            },
+            {
+                "file_name": "orders.csv",
+                "total_rows": 3421083,
+                "total_columns": 7,
+                "file_size_mb": 103.92
+            },
+            {
+                "file_name": "order_products__prior.csv",
+                "total_rows": 32434489,
+                "total_columns": 4,
+                "file_size_mb": 550.8
+            },
+            {
+                "file_name": "order_products__train.csv",
+                "total_rows": 1384617,
+                "total_columns": 4,
+                "file_size_mb": 23.54
+            },
+            {
+                "file_name": "products.csv",
+                "total_rows": 49688,
+                "total_columns": 4,
+                "file_size_mb": 2.07
+            }
+        ]
+    },
+    "primary_foreign_key_audit": {
+        "total_checks": 10,
+        "passed": 10,
+        "failed": 0,
+        "status": "PASS"
+    },
+    "business_rules_audit": {
+        "total_rules": 15,
+        "passed": 15,
+        "failed": 0,
+        "status": "PASS"
+    },
+    "composite_key_audit": {
+        "files_checked": 2,
+        "rows_checked": 33819106,
+        "duplicate_combinations": 0,
+        "status": "PASS"
+    },
+    "quality_summary": {
+        "primary_foreign_key_checks_passed": 10,
+        "business_rules_passed": 15,
+        "composite_key_duplicates": 0,
+        "overall_status": "PASS"
+    }
+}

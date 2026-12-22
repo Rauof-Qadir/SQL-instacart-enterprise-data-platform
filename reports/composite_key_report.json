@@ -1,0 +1,24 @@
+{
+    "project": "Instacart Enterprise Data Platform",
+    "generated_at_utc": "2026-12-22T11:20:36.767672+00:00",
+    "total_files": 2,
+    "total_rows_checked": 33819106,
+    "total_duplicate_combinations": 0,
+    "overall_status": "PASS",
+    "results": [
+        {
+            "file": "order_products__prior.csv",
+            "rows_checked": 32434489,
+            "unique_combinations": 32434489,
+            "duplicate_combinations": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__train.csv",
+            "rows_checked": 1384617,
+            "unique_combinations": 1384617,
+            "duplicate_combinations": 0,
+            "status": "PASS"
+        }
+    ]
+}

@@ -1,0 +1,83 @@
+{
+    "project": "Instacart Enterprise Data Platform",
+    "generated_at_utc": "2026-12-22T10:34:56.908081+00:00",
+    "primary_key_audit": [
+        {
+            "file": "aisles.csv",
+            "key": "aisle_id",
+            "rows": 134,
+            "unique_values": 134,
+            "duplicate_count": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "departments.csv",
+            "key": "department_id",
+            "rows": 21,
+            "unique_values": 21,
+            "duplicate_count": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "products.csv",
+            "key": "product_id",
+            "rows": 49688,
+            "unique_values": 49688,
+            "duplicate_count": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "orders.csv",
+            "key": "order_id",
+            "rows": 3421083,
+            "unique_values": 3421083,
+            "duplicate_count": 0,
+            "status": "PASS"
+        }
+    ],
+    "foreign_key_audit": [
+        {
+            "file": "products.csv",
+            "foreign_key": "aisle_id",
+            "rows_checked": 49688,
+            "orphan_count": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "products.csv",
+            "foreign_key": "department_id",
+            "rows_checked": 49688,
+            "orphan_count": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__prior.csv",
+            "foreign_key": "order_id",
+            "rows_checked": 32434489,
+            "orphan_count": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__prior.csv",
+            "foreign_key": "product_id",
+            "rows_checked": 32434489,
+            "orphan_count": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__train.csv",
+            "foreign_key": "order_id",
+            "rows_checked": 1384617,
+            "orphan_count": 0,
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__train.csv",
+            "foreign_key": "product_id",
+            "rows_checked": 1384617,
+            "orphan_count": 0,
+            "status": "PASS"
+        }
+    ],
+    "overall_status": "PASS"
+}

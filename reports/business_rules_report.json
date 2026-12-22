@@ -1,0 +1,145 @@
+{
+    "project": "Instacart Enterprise Data Platform",
+    "generated_at_utc": "2026-12-22T11:15:02.893747+00:00",
+    "total_rules": 15,
+    "passed_rules": 15,
+    "failed_rules": 0,
+    "overall_status": "PASS",
+    "validation_results": [
+        {
+            "file": "orders.csv",
+            "column": "order_id",
+            "rule": "order_id must be positive",
+            "rows_checked": 3421083,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "orders.csv",
+            "column": "user_id",
+            "rule": "user_id must be positive",
+            "rows_checked": 3421083,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "orders.csv",
+            "column": "order_number",
+            "rule": "order_number must be positive",
+            "rows_checked": 3421083,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "orders.csv",
+            "column": "order_dow",
+            "rule": "order_dow must be between 0 and 6",
+            "rows_checked": 3421083,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "orders.csv",
+            "column": "order_hour_of_day",
+            "rule": "order_hour_of_day must be between 0 and 23",
+            "rows_checked": 3421083,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "orders.csv",
+            "column": "eval_set",
+            "rule": "eval_set must be prior, train or test",
+            "rows_checked": 3421083,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "orders.csv",
+            "column": "days_since_prior_order",
+            "rule": "Must be NULL or between 0 and 30",
+            "rows_checked": 3421083,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__prior.csv",
+            "column": "order_id",
+            "rule": "order_id must be positive",
+            "rows_checked": 32434489,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__prior.csv",
+            "column": "product_id",
+            "rule": "product_id must be positive",
+            "rows_checked": 32434489,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__prior.csv",
+            "column": "add_to_cart_order",
+            "rule": "Must be positive",
+            "rows_checked": 32434489,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__prior.csv",
+            "column": "reordered",
+            "rule": "Must be 0 or 1",
+            "rows_checked": 32434489,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__train.csv",
+            "column": "order_id",
+            "rule": "order_id must be positive",
+            "rows_checked": 1384617,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__train.csv",
+            "column": "product_id",
+            "rule": "product_id must be positive",
+            "rows_checked": 1384617,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__train.csv",
+            "column": "add_to_cart_order",
+            "rule": "Must be positive",
+            "rows_checked": 1384617,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        },
+        {
+            "file": "order_products__train.csv",
+            "column": "reordered",
+            "rule": "Must be 0 or 1",
+            "rows_checked": 1384617,
+            "invalid_count": 0,
+            "invalid_examples": [],
+            "status": "PASS"
+        }
+    ]
+}
