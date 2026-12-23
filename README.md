@@ -56,64 +56,47 @@ The platform processes millions of grocery purchase records and converts them in
 
 ## Data Architecture
 
-The platform is structured as a layered PostgreSQL analytical warehouse designed for auditability, star-schema reporting, and downstream ML readiness.
+The platform follows a layered analytical warehouse architecture.
 
 ```text
-                    +------------------------+
-                    | INSTACART SOURCE DATA  |
-                    +-----------+------------+
-                                |
-                                v
-                    +------------------------+
-                    |     RAW DATA LAYER     |
-                    +-----------+------------+
-                                |
-                                v
-                    +------------------------+
-                    |     STAGING / AUDIT    |
-                    +-----------+------------+
-                                |
-                                v
-                    +------------------------+
-                    |  DATA QUALITY CHECKS   |
-                    +-----------+------------+
-                                |
-                                v
-                    +------------------------+
-                    |  PRODUCTION WAREHOUSE  |
-                    +-----+------------+-----+
-                          |            |
-            +-------------+            +-------------+
-            v                                        v
-  +-------------------+                    +-------------------+
-  | DIMENSION TABLES  |                    |    FACT TABLES    |
-  +---------+---------+                    +---------+---------+
-            |                                        |
-            +-------------+            +-------------+
-                          |            |
-                          v            v
-                    +------------------------+
-                    |    ANALYTICS LAYER     |
-                    +-----+------+------+----+
-                          |      |      |
-        +-----------------+      |      +-----------------+
-        v                        v                        v
-+---------------+      +-------------------+      +---------------+
-|   SQL VIEWS   |      | MATERIALIZED      |      |    INDEXES    |
-|               |      | VIEWS             |      |               |
-+-------+-------+      +---------+---------+      +-------+-------+
-        |                        |                        |
-        +-----------------+      |      +-----------------+
-                                 |
-                                 v
-                    +------------------------+
-                    | BUSINESS INTELLIGENCE  |
-                    +-----------+------------+
-                                |
-                                v
-                    +------------------------+
-                    | FUTURE MACHINE ML      |
-                    +------------------------+
+             INSTACART SOURCE DATA
+                      |
+                      v
+               RAW DATA LAYER
+                      |
+                      v
+              STAGING / AUDIT
+                      |
+                      v
+             DATA QUALITY CHECKS
+                      |
+                      v
+             PRODUCTION WAREHOUSE
+                      |
+             +--------+--------+
+             |                 |
+             v                 v
+       DIMENSION TABLES    FACT TABLES
+             |                 |
+             +--------+--------+
+                      |
+                      v
+              ANALYTICS LAYER
+                      |
+       +--------------+---------------+
+       |              |               |
+       v              v               v
+   SQL VIEWS     MATERIALIZED      INDEXES
+                    VIEWS
+       |              |               |
+       +--------------+---------------+
+                      |
+                      v
+            BUSINESS INTELLIGENCE
+                      |
+                      v
+         FUTURE MACHINE LEARNING
+```
 
 ### Production Warehouse
 
