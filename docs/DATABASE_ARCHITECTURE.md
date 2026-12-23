@@ -1,22 +1,14 @@
 # 🏗️ Instacart Database Architecture
-
-\<p align="center">
-&#x20; \<strong>Enterprise Grocery Intelligence & Data Platform\</strong>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Architecture-Relational%20Database-2563EB?style=for-the-badge](https://img.shields.io/badge/Architecture-Relational%20Database-2563EB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Data%20Model-ER%20Design-7C3AED?style=for-the-badge](https://img.shields.io/badge/Data%20Model-ER%20Design-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Records-37.29M-059669?style=for-the-badge](https://img.shields.io/badge/Records-37.29M-059669?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Data%20Quality-PASS-16A34A?style=for-the-badge](https://img.shields.io/badge/Data%20Quality-PASS-16A34A?style=for-the-badge)" />
-\</p>
-
-\<p align="center">
-&#x20; \<em>Database structure, entity relationships, integrity constraints, and data architecture documentation.\</em>
-\</p>
+<p align="center">
+  <strong>Enterprise Grocery Intelligence & Data Platform</strong><br><br>
+  <img src="https://img.shields.io/badge/Architecture-Relational_Database-2563EB?style=for-the-badge" alt="Architecture: Relational Database" />
+  <img src="https://img.shields.io/badge/Data_Model-ER_Design-7C3AED?style=for-the-badge" alt="Data Model: ER Design" />
+  <img src="https://img.shields.io/badge/Records-37.29M-059669?style=for-the-badge" alt="Records: 37.29M" />
+  <img src="https://img.shields.io/badge/Data_Quality-PASS-16A34A?style=for-the-badge" alt="Data Quality: PASS" /><br><br>
+  <em>Database structure, entity relationships, integrity constraints, and data architecture documentation.</em>
+</p>
 
 ---
-
 ## 📌 1. Architecture Overview
 
 The database architecture is designed to organize large-scale grocery transaction data into logically connected relational entities.
