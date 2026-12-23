@@ -1,15 +1,12 @@
 # Instacart Enterprise Data Platform & Business Analytics
 
 <p align="center">
-
-  **An Enterprise-Style PostgreSQL Data Warehouse and Advanced Grocery Analytics Platform**
-
-  <img src="https://img.shields.io/badge/PostgreSQL-18-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL 18"/>
-  <img src="https://img.shields.io/badge/SQL-Advanced-2563EB?style=for-the-badge" alt="Advanced SQL"/>
-  <img src="https://img.shields.io/badge/Data_Warehouse-Enterprise-0F766E?style=for-the-badge" alt="Data Warehouse"/>
-  <img src="https://img.shields.io/badge/Analytics-8_Modules-7C3AED?style=for-the-badge" alt="Analytics Modules"/>
-  <img src="https://img.shields.io/badge/Validation-SQL_Based-16A34A?style=for-the-badge" alt="SQL Validation"/>
-
+  <strong>An Enterprise-Style PostgreSQL Data Warehouse and Advanced Grocery Analytics Platform</strong><br><br>
+  <img src="https://img.shields.io/badge/PostgreSQL-18-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL 18" />
+  <img src="https://img.shields.io/badge/SQL-Advanced-2563EB?style=for-the-badge" alt="Advanced SQL" />
+  <img src="https://img.shields.io/badge/Data_Warehouse-Enterprise-0F766E?style=for-the-badge" alt="Data Warehouse" />
+  <img src="https://img.shields.io/badge/Analytics-8_Modules-7C3AED?style=for-the-badge" alt="Analytics Modules" />
+  <img src="https://img.shields.io/badge/Validation-SQL_Based-16A34A?style=for-the-badge" alt="SQL Validation" />
 </p>
 
 ---
